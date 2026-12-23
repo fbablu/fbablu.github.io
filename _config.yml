@@ -1,0 +1,6 @@
+include:
+  - .well-known
+exclude:
+  - README.md
+  - LICENSE
+  - package.json

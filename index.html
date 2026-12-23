@@ -3,117 +3,45 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>fardeen bablu</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>Fardeen Bablu</title>
     <meta
       name="description"
-      content="Fardeen Bablu. Research engineer at the Vanderbilt Institute of National Security. I build measurement systems and field software in Go, Rust, and Python."
+      content="Research Engineer at the Vanderbilt Institute of National Security and co-founder of Vectr. I build security research tools and field software."
     />
+    <link rel="canonical" href="https://fbablu.github.io/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Fardeen Bablu" />
+    <meta property="og:description" content="Research Engineer at the Vanderbilt Institute of National Security and co-founder of Vectr. I build security research tools and field software." />
+    <meta property="og:url" content="https://fbablu.github.io/" />
     <link rel="stylesheet" href="style.css" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="128x128" />
     <link rel="stylesheet" href="/toggle.css" />
     <script src="/theme.js"></script>
+    <script src="/email.js" defer></script>
   </head>
   <body>
     <main>
       <header class="site-header">
         <div class="header-text">
           <h1>Fardeen Bablu</h1>
-          <p class="intro">
-            I build measurement systems and field software in Go, Rust, and
-            Python.
-          </p>
-          <p>Vanderbilt B.S. in CS + Math + Public Health. U.S. citizen, clearance-eligible.</p>
+          <p class="intro">I build security research tools and field software.</p>
           <p class="currently">
             <span class="dot" aria-hidden="true"></span>
             <span
-              >Research engineer at the Vanderbilt Institute of National
-              Security (Wicked Problems Lab)</span
+              >Research Engineer, Vanderbilt Institute of National Security</span
             >
           </p>
-          <nav class="links" aria-label="Links">
-            <a
-              href="https://github.com/fbablu/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="GitHub"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
-                />
-              </svg>
-            </a>
-            <a
-              href="https://www.linkedin.com/in/fbablu"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"
-                />
-                <rect x="2" y="9" width="4" height="12" />
-                <circle cx="4" cy="4" r="2" />
-              </svg>
-            </a>
-            <a
-              href="/resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Résumé"
-            >
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path
-                  d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"
-                />
-                <polyline points="14 2 14 8 20 8" />
-                <line x1="16" y1="13" x2="8" y2="13" />
-                <line x1="16" y1="17" x2="8" y2="17" />
-                <polyline points="10 9 9 9 8 9" />
-              </svg>
-            </a>
-            <a href="/blog/" aria-label="Writing">
-              <svg
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <path d="M12 20h9" />
-                <path
-                  d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"
-                />
-              </svg>
-            </a>
+          <nav class="text-links" aria-label="Links">
+            <a href="/resume.pdf">Resume</a>
+            <a href="https://github.com/fbablu/">GitHub</a>
+            <a href="https://www.linkedin.com/in/fbablu">LinkedIn</a>
+            <a id="email" href="/resume.pdf">Email</a>
           </nav>
         </div>
         <div class="theme-control">
@@ -129,291 +57,111 @@
       <hr />
 
       <section aria-labelledby="selected-heading">
-        <h2 id="selected-heading">Selected work</h2>
+        <h2 id="selected-heading">Work</h2>
         <ul class="projects featured">
           <li>
             <div class="project-head">
-              <h3>Post-quantum TLS measurement</h3>
+              <h3>CIPHERMARCH</h3>
             </div>
-            <p>
-              Work I led at Vanderbilt's Institute of National Security: a
-              census of post-quantum TLS across 33,069 government, university,
-              and financial domains, plus a 1M-site extension. A Go prober and
-              a statistics layer (Wilson intervals, Manski bounds) found 3,834
-              domains whose homepage uses ML-KEM while their login, checkout, or
-              API path is still classical-only.
-            </p>
+            <p>A census of the top 1M websites that measures how many use post-quantum encryption. I lead the project and built its scanner in Go. Sites that do not answer are counted as unknown, not as insecure.</p>
           </li>
 
           <li>
             <div class="project-head">
-              <h3>vectr</h3>
+              <h3>Vectr</h3>
               <p class="project-links">
-                <a href="/projects/vectr.html">case study</a>
+                <a href="/projects/vectr.html" aria-label="Vectr: case study">case study</a>
                 ·
-                <a
-                  href="https://vectr.live/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >live</a
-                >
-                ·
-                <a
-                  href="https://www.figma.com/design/t3eZT3k53f7x71oeaF5yGC/vectr?node-id=0-1&amp;t=pqYJJneRoVuDgQrI-1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >pitch</a
-                >
+                <a href="https://www.youtube.com/watch?v=Rof1bZkDPeY" aria-label="Vectr: demo">demo</a>
               </p>
             </div>
-            <p>
-              Pre-arrival spatial intelligence for EMTs: scene intel, routing,
-              and helicopter landing-zone scoring. Rust and PostGIS backend,
-              field-tested on a 3-day ride-along with Greene County EMS.
-            </p>
+            <p>Pre-arrival software for rural EMS crews. I co-founded it, led engineering, and field-tested it with Greene County EMS in Tennessee.</p>
           </li>
 
           <li>
             <div class="project-head">
               <h3>HUSH-MESH</h3>
               <p class="project-links">
-                <a
-                  href="https://github.com/fbablu/hush-mesh/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
+                <a href="https://github.com/fbablu/hush-mesh/" aria-label="HUSH-MESH: code">code</a>
                 ·
-                <a
-                  href="https://drive.google.com/file/d/1GIMq0oROrFASG00U4HrpfS6FhYHmrKbj/view"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >pitch</a
-                >
+                <a href="https://drive.google.com/file/d/1GIMq0oROrFASG00U4HrpfS6FhYHmrKbj/view" aria-label="HUSH-MESH: pitch">pitch</a>
               </p>
             </div>
-            <p>
-              Convoy-protection simulation: an A* mission planner over MQTT
-              edge agents, with a React view of the convoy, drones, and
-              threats. Rewritten after the hackathon to fix a cross-thread bug
-              that dropped every planner recommendation.
-            </p>
-            <p class="award">2nd Place ($15K), Amazon Mission Autonomy Hackathon</p>
+            <p>A team simulation of drones protecting a convoy. I built the React simulation, then fixed the mission planner after the event.</p>
+            <p class="award">2nd place ($15K), Amazon Mission Autonomy Hackathon</p>
           </li>
 
           <li>
             <div class="project-head">
-              <h3>Sentinel</h3>
+              <h3>AI safety testing</h3>
             </div>
-            <p>
-              LLM safety study at the Institute, where I built the probe
-              pipeline: 4,472 harmful-request
-              probes across 5 models behind 0 to 90% many-shot padding, with
-              Wilson intervals per cell. Refusal fell by up to 22.7 points.
-            </p>
+            <p>Tests of when language models stop refusing harmful requests. Refusals fell by up to 22.7 points when the context was filled with jailbreak examples.</p>
+          </li>
+
+          <li>
+            <div class="project-head">
+              <h3>Niyah</h3>
+              <p class="project-links">
+                <a href="https://niyah.live" aria-label="Niyah: site">site</a>
+              </p>
+            </div>
+            <p>An iOS focus app. You put money on a work session and lose it if you quit early.</p>
           </li>
         </ul>
       </section>
 
       <section class="more" aria-labelledby="more-heading">
-        <h2 id="more-heading">More</h2>
+        <h2 id="more-heading">Earlier</h2>
         <ul class="projects compact">
           <li>
             <div class="project-head">
-              <h3>Niyah</h3>
+              <h3>spevents</h3>
               <p class="project-links">
-                <a
-                  href="https://niyah.live"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >live</a
-                >
+                <a href="/projects/spevents.html" aria-label="spevents: case study">case study</a>
+                ·
+                <a href="https://github.com/fbablu/spevents-frontend" aria-label="spevents: code">code</a>
               </p>
             </div>
-            <p class="compact-desc">
-              iOS focus app where you stake money on a session. Swift Screen
-              Time extensions under Apple's FamilyControls entitlement, Stripe,
-              and Plaid.
-            </p>
-          </li>
-
-          <li>
-            <div class="project-head">
-              <h3>spevents.live</h3>
-              <p class="project-links">
-                <a href="/projects/spevents.html">case study</a>
-                ·
-                <a
-                  href="https://www.spevents.live/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >live</a
-                >
-                ·
-                <a
-                  href="https://github.com/fbablu/spevents-frontend"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
-              </p>
-            </div>
-            <p class="compact-desc">QR-code photo wall for live events.</p>
-          </li>
-
-          <li>
-            <div class="project-head">
-              <h3>vabsvu</h3>
-              <p class="project-links">
-                <a
-                  href="https://vabsvu.github.io/"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >live</a
-                >
-                ·
-                <a
-                  href="https://github.com/vabsvu/vabsvu.github.io"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
-              </p>
-            </div>
-            <p class="compact-desc">
-              Site for Vanderbilt's Association of Bengali Students.
-            </p>
+            <p class="compact-desc">QR-code photo wall, used at 4 live events.</p>
           </li>
 
           <li>
             <div class="project-head">
               <h3>OcclusionTrack</h3>
               <p class="project-links">
-                <a
-                  href="https://github.com/usman-khan12/vision-model-ironsite-x-vandy-hackathon"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
+                <a href="https://github.com/usman-khan12/vision-model-ironsite-x-vandy-hackathon" aria-label="OcclusionTrack: code">code</a>
                 ·
-                <a
-                  href="https://docs.google.com/presentation/d/1ohvFnF6tULQ_vFGDLaKV6--he7dZ4CWQnwXMaSRhPIQ/edit?usp=sharing"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >pitch</a
-                >
+                <a href="https://docs.google.com/presentation/d/1ohvFnF6tULQ_vFGDLaKV6--he7dZ4CWQnwXMaSRhPIQ/edit?usp=sharing" aria-label="OcclusionTrack: pitch">pitch</a>
               </p>
             </div>
-            <p class="compact-desc">
-              Object permanence for construction-site video. I led the idea
-              and pitch.
-            </p>
-            <p class="award">3rd Place ($2.5K), Ironsite Spatial Hackathon</p>
-          </li>
-
-          <li>
-            <div class="project-head">
-              <h3>Gemicast</h3>
-              <p class="project-links">
-                <a
-                  href="https://docs.google.com/presentation/d/1OpJ9mJ16NzwnT-PTWYOMYuWrQTtofdJ9/edit?slide=id.p1#slide=id.p1"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >pitch</a
-                >
-              </p>
-            </div>
-            <p class="compact-desc">Outage-risk ML for Tennessee counties.</p>
-            <p class="award">Demo Day, Google Solutions Challenge</p>
+            <p class="compact-desc">Object tracking for construction video. I led the idea and pitch. 3rd place, Ironsite hackathon.</p>
           </li>
 
           <li>
             <div class="project-head">
               <h3>NPForward</h3>
               <p class="project-links">
-                <a
-                  href="https://drive.google.com/file/d/1izkAAKIDs_o7c44yIynNjDJG2l48cLDM/view"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >pitch</a
-                >
+                <a href="https://drive.google.com/file/d/1izkAAKIDs_o7c44yIynNjDJG2l48cLDM/view" aria-label="NPForward: pitch">pitch</a>
               </p>
             </div>
-            <p class="compact-desc">
-              AR collectibles for the U.S. National Parks.
-            </p>
-            <p class="award">Top 5 Finalist, Accenture Innovation Challenge</p>
-          </li>
-
-          <li>
-            <div class="project-head">
-              <h3>AI Pong</h3>
-              <p class="project-links">
-                <a
-                  href="https://github.com/Tobena-04/deep_learning_pong_project"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
-              </p>
-            </div>
-            <p class="compact-desc">
-              DQN and PPO agents vs a Pong clone built in C++/SDL2.
-            </p>
-          </li>
-
-          <li>
-            <div class="project-head">
-              <h3>Network Project</h3>
-              <p class="project-links">
-                <a
-                  href="https://github.com/fbablu/cs3891-network-project"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
-              </p>
-            </div>
-            <p class="compact-desc">
-              Healthcare-provider network analysis in NetworkX.
-            </p>
+            <p class="compact-desc">AR concept for the National Parks. Finalist, Accenture Innovation Challenge.</p>
           </li>
 
           <li>
             <div class="project-head">
               <h3>QuizLITE</h3>
               <p class="project-links">
-                <a
-                  href="https://github.com/a-shrey/QuizLITE"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
+                <a href="https://github.com/fbablu/QuizLITE" aria-label="QuizLITE: code">code</a>
               </p>
             </div>
-            <p class="compact-desc">
-              Offline flashcard desktop app in C++/Qt6.
-            </p>
-          </li>
-
-          <li>
-            <div class="project-head">
-              <h3>CrossSpec</h3>
-              <p class="project-links">
-                <a
-                  href="https://github.com/fbablu/CrossSpec"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >code</a
-                >
-              </p>
-            </div>
-            <p class="compact-desc">
-              Cross-species histopathology segmentation research.
-            </p>
+            <p class="compact-desc">Offline flashcard app in C++ and Qt.</p>
           </li>
         </ul>
       </section>
+      <footer class="site-footer">
+        No cookies, trackers, or third-party scripts on this page.
+        <a href="/.well-known/security.txt">security.txt</a>
+      </footer>
     </main>
   </body>
 </html>

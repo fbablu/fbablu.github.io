@@ -3,14 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>fardeen bablu | spevents</title>
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'"
+    />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>spevents | Fardeen Bablu</title>
     <meta
       name="description"
       content="Real-time photo wall for live events. Guests scan a QR code (no app download) and their photos hit the venue screen in seconds."
     />
     <link rel="stylesheet" href="vectr.css" />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
-    <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32" />
+    <link rel="icon" href="/favicon.png" type="image/png" sizes="128x128" />
     <link rel="stylesheet" href="/toggle.css" />
     <script src="/theme.js"></script>
   </head>
@@ -30,12 +35,11 @@
       </div>
 
       <header class="hero">
-        <div class="hero-meta">case study · 2024-2025</div>
+        <div class="hero-meta">Case study · 2024 to 2025</div>
         <h1>spevents.live</h1>
         <p class="hero-sub">
-          Real-time photo wall for live events. Guests scan a QR code (no app
-          download) and their photos hit the venue screen in seconds. Shipped at
-          4 live events.
+          A photo wall for live events. Guests scan a QR code and their photos
+          show up on the venue screen. Used at 4 live events.
         </p>
         <div class="hero-actions">
           <a
@@ -56,47 +60,18 @@
       </header>
 
       <section class="content-section">
-        <h2>What it is</h2>
-        <ul class="bullets">
-          <li>
-            <strong>Real-time event photo wall.</strong> QR upload with no app
-            download; guest photos reach the venue screen near-instantly via
-            adaptive polling + CloudFront edge delivery. Served 200+ photos
-            across 4 live events.
-          </li>
-          <li>
-            <strong>Full-stack 3D/AI.</strong> React Three Fiber venue
-            reconstruction, Claude-generated captions, on-device WASM NSFW
-            moderation, and direct-to-edge Blob uploads.
-          </li>
-          <li>
-            <strong>Mobile, low-latency UX.</strong> WebRTC camera capture,
-            swipe-to-review, 30-70% pre-upload compression, lazy blur-up images,
-            and scavenger-hunt gamification.
-          </li>
-        </ul>
-      </section>
-
-      <section class="content-section">
-        <h2>How it's built</h2>
+        <h2>How it works</h2>
         <p>
-          Serverless front to back: a React + React Three Fiber client, REST API
-          on Vercel, Firebase Auth + Firestore for sessions, and S3 + CloudFront
-          for photo storage and edge delivery. Five display modes (Grid,
-          Slideshow, 3D venue, Parallax, and Fun) animate with Framer Motion,
-          and client-side NSFW moderation screens photos before they reach the
-          wall.
+          Guests will not download an app, so everything runs in the browser.
+          They scan, take a photo, and send it. The phone compresses the photo
+          and checks it for nudity before upload.
         </p>
         <p>
-          The design constraint that shaped everything: a wedding guest will not
-          download an app. Scan, shoot, see it on the wall: under ten seconds,
-          zero onboarding.
+          React and TypeScript on the front end, a REST API on Vercel, Firebase
+          for sign-in and sessions, and S3 with CloudFront for photos.
         </p>
       </section>
 
-      <footer class="page-footer">
-        <p>Built 2024-2025 · Live at spevents.live</p>
-      </footer>
-    </main>
+      </main>
   </body>
 </html>

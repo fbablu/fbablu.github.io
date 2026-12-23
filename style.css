@@ -96,36 +96,15 @@ h1 {
   font-size: 0.9375rem;
 }
 
-.links {
+.text-links {
   display: flex;
-  align-items: center;
-  gap: 1.1rem;
-  margin-top: 0.5rem;
-  color: var(--muted);
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  font-size: 0.9375rem;
 }
 
-.links a {
-  display: inline-flex;
-  padding: 0.25rem;
-  color: var(--muted);
-  text-decoration: none;
-  border-bottom: 0;
-}
-
-.links a:hover {
-  color: var(--accent);
-}
-
-.links a:focus-visible {
-  outline: 2px solid var(--accent);
-  outline-offset: 3px;
-  border-radius: 6px;
-}
-
-.links svg {
-  display: block;
-  width: 20px;
-  height: 20px;
+.text-links a {
+  padding: 0.15rem 0;
 }
 
 hr {
@@ -232,9 +211,16 @@ hr,
 .compact-desc,
 .project-links,
 .project-links a,
-.links a,
 .award {
   transition:
     color 0.2s ease,
     border-color 0.2s ease;
+}
+
+.site-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--rule);
+  font-size: 0.8125rem;
+  color: var(--muted);
 }
